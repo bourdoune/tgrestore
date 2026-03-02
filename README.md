@@ -1,19 +1,13 @@
 # tgrestore
 Restore full Telegram chats from JSON export with media support using two accounts. Maintains chronological order and handles large-scale message replay automatically.
 
-# Telegram Chat Restore ⚡
+# Telegram Chat Restore
 
 [![Version](https://img.shields.io/badge/version-0.2a-blue)](https://github.com/yourusername/telegram-chat-restore)  
 [![Python](https://img.shields.io/badge/python-3.8%2B-blue)](https://www.python.org/)  
 [![Node.js](https://img.shields.io/badge/node-%3E=18-green)](https://nodejs.org/)  
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)  
-[![Coverage](https://img.shields.io/badge/coverage-NA-lightgrey)](#)  
-
----
-
-> Restore a **full Telegram chat** from a JSON export into a live chat using **two accounts**, preserving chronological order. Supports text, media, and voice messages.
-
----
+[![Coverage](https://img.shields.io/badge/coverage-N/A-lightgrey)](#)  
 
 ## 🔹 Version
 
@@ -62,9 +56,9 @@ pip install tqdm
 
 
 Telegram API Setup
-	1.	Go to my.telegram.org￼ → API Development Tools
-	2.	Create an application
-	3.	Copy your api_id and api_hash
+-	1.	Go to my.telegram.org￼ → API Development Tools
+-	2.	Create an application
+-	3.	Copy your api_id and api_hash
 
   
 Configuration
